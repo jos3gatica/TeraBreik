@@ -1,0 +1,10 @@
+file,path
+index.html,output/threejs-onepage-vite/index.html
+package.json,output/threejs-onepage-vite/package.json
+vite.config.js,output/threejs-onepage-vite/vite.config.js
+assets/style.css,output/threejs-onepage-vite/assets/style.css
+src/main.js,output/threejs-onepage-vite/src/main.js
+src/core/content.js,output/threejs-onepage-vite/src/core/content.js
+src/core/scene.js,output/threejs-onepage-vite/src/core/scene.js
+src/core/ui.js,output/threejs-onepage-vite/src/core/ui.js
+src/sections/hero.js,output/threejs-onepage-vite/src/sections/hero.js
